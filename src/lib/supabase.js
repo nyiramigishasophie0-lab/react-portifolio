@@ -37,3 +37,6 @@ export async function testSupabaseConnection() {
         message: 'Supabase database connection successful.'
     }
 }
+console.log('Supabase URL:', supabaseUrl)
+console.log('Supabase Key exists:', Boolean(supabaseKey))
+console.log('Supabase configured:', supabaseConfigured)
