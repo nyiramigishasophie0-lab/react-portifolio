@@ -180,11 +180,11 @@ function LoginPage() {
 
       navigate('/admin', { replace: true })
     } catch (error) {
-      console.error('Admin sign-in failed:', error)
-      setMessage('Sign-in failed. Check your email and password.')
-    } finally {
-      setLoading(false)
-    }
+  console.error('Admin sign-in failed:', error)
+  setMessage(error.message || 'Login failed. Please try again.')
+} finally {
+  setLoading(false)
+}
   }
 
   return (
